@@ -206,3 +206,9 @@ details p { margin-top:10px; color:var(--doux); }
 .photo.remplie img { width:100%; height:100%; object-fit:contain; }
 .credit-aa { display:block; font-size:.72rem; color:var(--doux); margin-top:4px; }
 .etiquette { position:absolute; top:8px; inset-inline-start:8px; padding:3px 10px; border-radius:999px; background:rgba(2,16,28,.78); color:#fff; font-size:.75rem; font-weight:600; }
+
+.reserver { display:flex; align-items:center; gap:12px; white-space:nowrap; }
+.reserver a:not(.bouton) { font-weight:700; text-decoration:none; }
+.reserver .bouton { padding:8px 16px; }
+@media (min-width:861px) { .barre .boite { flex-wrap:wrap; } .menu { gap:18px; } }
+@media (max-width:860px) { .reserver { margin-inline-start:auto; } .reserver a:not(.bouton) { display:none; } .barre .boite .langues { margin-inline-start:0; } }

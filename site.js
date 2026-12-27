@@ -55,8 +55,9 @@ if (formulaire) {
   formulaire.addEventListener("submit", e => {
     e.preventDefault();
     const d = new FormData(formulaire);
-    const lignes = ["Bonjour, je souhaite un devis.", `Nom : ${d.get("nom")}`, `Service : ${d.get("service")}`, `Lieu : ${d.get("lieu")}`];
+    const lignes = ["Bonjour, je souhaite réserver.", `Nom : ${d.get("nom")}`, `Service : ${d.get("service")}`, `Lieu : ${d.get("lieu")}`];
     if (d.get("date")) lignes.push(`Date souhaitée : ${d.get("date").split("-").reverse().join("/")}`);
+    if (d.get("heure")) lignes.push(`Heure souhaitée : ${d.get("heure")}`);
     if (d.get("details")) lignes.push(`Détails : ${d.get("details")}`);
     if (!CONTACT.whatsapp) {
       document.getElementById("message").textContent = "Maquette : le numéro WhatsApp n'est pas encore configuré.";
@@ -118,3 +119,21 @@ partenaires.forEach(({ nom, lien }) => {
   document.getElementById("partenaires").appendChild(a);
 });
 document.getElementById("annee").textContent = new Date().getFullYear();
+
+// Numéro et bouton « Réserver » en haut de chaque page
+const reserver = document.createElement("div");
+reserver.className = "reserver";
+const numero = CONTACT.telephone || CONTACT.whatsapp;
+if (numero) {
+  const appel = document.createElement("a");
+  appel.href = `tel:+${numero}`;
+  appel.dir = "ltr";
+  appel.textContent = `+${numero.replace(/^(216)(\d{2})(\d{3})(\d{3})$/, "$1 $2 $3 $4")}`;
+  reserver.appendChild(appel);
+}
+const bouton = document.createElement("a");
+bouton.className = "bouton";
+bouton.href = "index.html#devis";
+bouton.textContent = "Réserver";
+reserver.appendChild(bouton);
+document.querySelector(".barre .burger").before(reserver);

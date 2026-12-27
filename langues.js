@@ -2,6 +2,15 @@
 (() => {
 const T = `
 Accueil|Home|الرئيسية
+Particuliers|Homes|للأفراد
+Entreprises|Businesses|للشركات
+Espace|Area|فضاء
+Réserver|Book|احجز
+Réserver →|Book →|احجز ←
+Réserver ou demander un devis|Book or request a quote|احجز أو اطلب عرض سعر
+Heure souhaitée|Preferred time|الوقت المطلوب
+Maisons, appartements et espaces privés.|Houses, flats and private spaces.|المنازل والشقق والفضاءات الخاصة.
+Bureaux, commerces, restaurants et immeubles.|Offices, shops, restaurants and buildings.|المكاتب والمحلات والمطاعم والعمارات.
 Exemples d'interventions proposées, en photos d'illustration.|Examples of the jobs we offer, shown with stock photos.|أمثلة عن الخدمات التي نقدّمها، بصور توضيحية.
 Photo d'illustration|Stock photo|صورة توضيحية
 Façade vitrée d'un immeuble|Glass façade of a building|واجهة زجاجية لعمارة
