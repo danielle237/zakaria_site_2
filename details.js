@@ -33,7 +33,7 @@
     <div class="icone"></div><h2 id="fiche-titre"></h2><p class="resume"></p>
     <h3>Ce que nous faisons</h3><ul></ul>
     <h3>À nous préciser</h3><p class="preciser"></p>
-    <a class="bouton" href="#devis">Demander ce service →</a>`;
+    <a class="bouton" href="reservation.html">Réserver ce service →</a>`;
   document.body.appendChild(fenetre);
   const q = s => fenetre.querySelector(s);
 
@@ -51,7 +51,7 @@
       q(".resume").textContent = titre.parentElement.querySelector("p").textContent;
       q("ul").replaceChildren(...D[nom][0].map(t => Object.assign(document.createElement("li"), { textContent: t })));
       q(".preciser").textContent = D[nom][1];
-      q("a").onclick = () => { document.getElementById("service").value = lien.dataset.service; fenetre.close(); };
+      q("a").href = `reservation.html?service=${encodeURIComponent(lien.dataset.service)}`;
       fenetre.showModal();
     });
   });

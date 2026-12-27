@@ -49,8 +49,9 @@ if (formulaire) {
   jour.setMinutes(jour.getMinutes() - jour.getTimezoneOffset());
   document.getElementById("date").min = jour.toISOString().slice(0, 10);
 
-  document.querySelectorAll("[data-service]").forEach(lien =>
-    lien.addEventListener("click", () => { document.getElementById("service").value = lien.dataset.service; }));
+  const choisi = new URLSearchParams(location.search).get("service");
+  const liste = document.getElementById("service");
+  if ([...liste.options].some(o => o.value === choisi)) liste.value = choisi;
 
   formulaire.addEventListener("submit", e => {
     e.preventDefault();
@@ -135,7 +136,7 @@ if (numero) {
 }
 const bouton = document.createElement("a");
 bouton.className = "bouton";
-bouton.href = "index.html#devis";
+bouton.href = "reservation.html";
 bouton.textContent = "Réserver";
 reserver.appendChild(bouton);
 document.querySelector(".barre .burger").before(reserver);

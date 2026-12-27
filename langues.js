@@ -6,6 +6,10 @@ Particuliers|Homes|للأفراد
 Entreprises|Businesses|للشركات
 Espace|Area|فضاء
 Réserver|Book|احجز
+Réservez votre|Book your|احجز
+passage|visit|موعدك
+Le devis est gratuit.|The quote is free.|عرض السعر مجاني.
+Réserver ce service →|Book this service →|احجز هذه الخدمة ←
 Pour qui ?|Who is it for?|لمن هذه الخدمات؟
 Choisissez votre espace.|Choose your area.|اختر فضاءك.
 Services particuliers|Home services|خدمات الأفراد
