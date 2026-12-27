@@ -285,3 +285,10 @@ details p { margin-top:10px; color:var(--doux); }
 .chat-choix button:hover { background:#bae6fd; }
 .chat-saisie button { background:linear-gradient(135deg,#7dd3fc,#38bdf8); color:#062a5e; }
 .chat .msg.moi, .chat .msg.client, .chat .msg.user { background:#bae6fd; color:#062a5e; }
+
+/* Police de la barre du haut et des titres */
+.barre, h1, h2, .bouton { font-family:"Poppins","Segoe UI",system-ui,sans-serif; }
+.barre .logo { font-size:1.02rem; font-weight:700; letter-spacing:-.01em; }
+.menu a { font-weight:500; }
+@media (min-width:861px) { .menu { font-size:.84rem; gap:13px; } .barre .bouton { font-size:.86rem; } }
+@media (min-width:861px) and (max-width:1279px) { .numeros { display:none; } }
