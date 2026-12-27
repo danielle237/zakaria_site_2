@@ -304,3 +304,4 @@ details p { margin-top:10px; color:var(--doux); }
 .chat-saisie input::placeholder { color:#3b6ea5; }
 .chat-saisie input:focus { border-color:#0b3c91; box-shadow:0 0 0 4px rgba(56,189,248,.35); }
 .chat-saisie button { background:linear-gradient(135deg,#1d6fd6,#0b3c91); color:#fff; font-size:1.1rem; }
+.chat-saisie input:focus-visible, .chat-saisie input:focus { outline:none; border-color:#0b3c91; }
