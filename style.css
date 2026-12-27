@@ -266,5 +266,6 @@ details p { margin-top:10px; color:var(--doux); }
 .bouton:not(.verre):hover { background:linear-gradient(120deg,#d64412,#e8501c); box-shadow:0 14px 30px rgba(232,80,28,.5); }
 .langues button[aria-pressed="true"] { background:#fff; color:#0b3c91; }
 
-.photos-espace .vignette { width:100%; height:200px; object-fit:cover; border-radius:16px; margin-bottom:14px; }
+.photos-espace .avec-photo { overflow:hidden; }
+.photos-espace .vignette { display:block; width:auto; align-self:stretch; min-width:calc(100% + 60px); height:210px; object-fit:cover; margin:-30px -30px 14px; border-radius:0; }
 .photos-espace .avec-photo .icone { display:none; }
