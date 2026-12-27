@@ -275,3 +275,13 @@ details p { margin-top:10px; color:var(--doux); }
 
 .photo-cvms { display:block; width:100%; max-height:420px; object-fit:cover; border-radius:22px; margin:0 0 24px; box-shadow:var(--ombre); }
 .grille + .photo-cvms { margin-top:24px; }
+
+/* Assistant : bleu ciel */
+.bouton.flottant { background:linear-gradient(120deg,#7dd3fc,#38bdf8); color:#062a5e; text-shadow:none; box-shadow:0 10px 26px rgba(56,189,248,.5); }
+.bouton.flottant:hover { background:linear-gradient(120deg,#bae6fd,#7dd3fc); box-shadow:0 14px 30px rgba(56,189,248,.6); }
+.chat-tete { background:linear-gradient(120deg,#7dd3fc,#38bdf8); color:#062a5e; }
+.chat-tete button { color:#062a5e; }
+.chat-choix button { border-color:#38bdf8; }
+.chat-choix button:hover { background:#bae6fd; }
+.chat-saisie button { background:linear-gradient(135deg,#7dd3fc,#38bdf8); color:#062a5e; }
+.chat .msg.moi, .chat .msg.client, .chat .msg.user { background:#bae6fd; color:#062a5e; }
