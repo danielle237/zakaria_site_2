@@ -244,3 +244,13 @@ details p { margin-top:10px; color:var(--doux); }
 .position:hover { background:var(--eau); color:var(--nuit); }
 
 #champ-autre[hidden] { display:none; }
+
+/* Accueil : vidéo en arrière-plan de l'en-tête */
+.hero-video { position:relative; overflow:hidden; background:var(--nuit); min-height:100svh; }
+.hero-video .fond-video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.hero-video::before { content:""; position:absolute; inset:0; z-index:1; background:linear-gradient(90deg, rgba(16,13,9,.94) 0%, rgba(16,13,9,.75) 45%, rgba(16,13,9,.2) 100%); }
+[dir="rtl"] .hero-video::before { transform:scaleX(-1); }
+.hero-video > .boite { position:relative; z-index:2; grid-template-columns:minmax(0,720px); justify-content:start; }
+.hero-video > .vague { z-index:2; }
+.credit-video { position:absolute; z-index:3; inset-inline-end:14px; bottom:100px; font-size:.75rem; color:#fff; opacity:.75; }
+@media (prefers-reduced-motion:reduce) { .hero-video .fond-video { display:none; } }

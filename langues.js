@@ -6,6 +6,7 @@ Particuliers|Homes|للأفراد
 Entreprises|Businesses|للشركات
 Espace|Area|فضاء
 Réserver|Book|احجز
+Vidéo d’illustration|Stock video|فيديو توضيحي
 Précisez le service|Which service?|حدّد الخدمة
 📍 Utiliser ma position|📍 Use my location|📍 استعمل موقعي
 Recherche de votre position…|Finding your location…|جارٍ تحديد موقعك…
