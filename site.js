@@ -53,6 +53,15 @@ if (formulaire) {
   const liste = document.getElementById("service");
   if ([...liste.options].some(o => o.value === choisi)) liste.value = choisi;
 
+  const champAutre = document.getElementById("champ-autre");
+  const montrerAutre = () => {
+    if (!champAutre) return;
+    champAutre.hidden = liste.value !== "Autre";
+    document.getElementById("autre").required = !champAutre.hidden;
+  };
+  liste.addEventListener("change", montrerAutre);
+  montrerAutre();
+
   const position = document.getElementById("position");
   if (position) position.addEventListener("click", () => {
     const etat = document.getElementById("etat-position");
@@ -71,7 +80,7 @@ if (formulaire) {
   formulaire.addEventListener("submit", e => {
     e.preventDefault();
     const d = new FormData(formulaire);
-    const lignes = ["Bonjour, je souhaite réserver.", `Nom : ${d.get("nom")}`, `Téléphone : ${d.get("telephone")}`, `Service : ${d.get("service")}`, `Lieu : ${d.get("lieu")}`];
+    const lignes = ["Bonjour, je souhaite réserver.", `Nom : ${d.get("nom")}`, `Téléphone : ${d.get("telephone")}`, `Service : ${d.get("service") === "Autre" ? d.get("autre") : d.get("service")}`, `Lieu : ${d.get("lieu")}`];
     if (d.get("carte")) lignes.push(`Localisation : ${d.get("carte")}`);
     if (d.get("societe")) lignes.push(`Société : ${d.get("societe")}`);
     if (d.get("email")) lignes.push(`E-mail : ${d.get("email")}`);

@@ -242,3 +242,5 @@ details p { margin-top:10px; color:var(--doux); }
 .lieu { display:grid; gap:8px; align-content:start; }
 .position { justify-self:start; font:inherit; font-size:.9rem; font-weight:700; cursor:pointer; padding:7px 14px; border-radius:999px; border:2px solid var(--eau); background:transparent; color:var(--texte); }
 .position:hover { background:var(--eau); color:var(--nuit); }
+
+#champ-autre[hidden] { display:none; }
