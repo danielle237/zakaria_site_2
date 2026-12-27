@@ -40,6 +40,7 @@ function activer(id, valeur, lien, texte) {
 activer("whatsapp", CONTACT.whatsapp, `https://wa.me/${CONTACT.whatsapp}`, `+${CONTACT.whatsapp}`);
 activer("telegram", CONTACT.telegram, `https://t.me/${CONTACT.telegram}`, `@${CONTACT.telegram}`);
 activer("telephone", CONTACT.telephone, `tel:+${CONTACT.telephone}`, `+${CONTACT.telephone}`);
+activer("telephone2", CONTACT.telephone2, `tel:+${CONTACT.telephone2}`, `+${CONTACT.telephone2}`);
 activer("email", CONTACT.email, `mailto:${CONTACT.email}`, CONTACT.email);
 activer("bulle-wa", CONTACT.whatsapp, `https://wa.me/${CONTACT.whatsapp}`);
 
@@ -151,14 +152,16 @@ document.getElementById("annee").textContent = new Date().getFullYear();
 // Numéro et bouton « Réserver » en haut de chaque page
 const reserver = document.createElement("div");
 reserver.className = "reserver";
-const numero = CONTACT.telephone || CONTACT.whatsapp;
-if (numero) {
+const numeros = document.createElement("span");
+numeros.className = "numeros";
+[CONTACT.telephone, CONTACT.telephone2].filter(Boolean).forEach(n => {
   const appel = document.createElement("a");
-  appel.href = `tel:+${numero}`;
+  appel.href = `tel:+${n}`;
   appel.dir = "ltr";
-  appel.textContent = `+${numero.replace(/^(216)(\d{2})(\d{3})(\d{3})$/, "$1 $2 $3 $4")}`;
-  reserver.appendChild(appel);
-}
+  appel.textContent = `+${n.replace(/^(225)(\d{2})(\d{2})(\d{2})(\d{2})(\d{2})$/, "$1 $2 $3 $4 $5 $6")}`;
+  numeros.appendChild(appel);
+});
+reserver.appendChild(numeros);
 const bouton = document.createElement("a");
 bouton.className = "bouton";
 bouton.href = "reservation.html";

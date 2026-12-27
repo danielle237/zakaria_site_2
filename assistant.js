@@ -7,7 +7,7 @@
   const boite = document.createElement("div");
   boite.innerHTML = `
     <button class="bouton flottant" id="ouvrir-chat" type="button" aria-expanded="false" aria-controls="chat">💬 Nous écrire</button>
-    <div class="chat" id="chat" role="dialog" aria-label="Assistant Clairevitre" hidden>
+    <div class="chat" id="chat" role="dialog" aria-label="Assistant Claire Vitre" hidden>
       <div class="chat-tete"><span class="avatar">✨</span><div><strong>Claire</strong><small>Assistante virtuelle</small></div><button type="button" id="fermer-chat" aria-label="Fermer">✕</button></div>
       <div class="chat-fil" aria-live="polite"></div>
       <div class="chat-choix"></div>
@@ -79,7 +79,7 @@
     ouvrir.setAttribute("aria-expanded", oui);
     ouvrir.hidden = oui;
     if (oui) {
-      if (!fil.children.length) dire("Bonjour 👋 Je suis Claire, l'assistante virtuelle de Clairevitre. Que puis-je faire pour vous ?", menu());
+      if (!fil.children.length) dire("Bonjour 👋 Je suis Claire, l'assistante virtuelle de Claire Vitre. Que puis-je faire pour vous ?", menu());
       saisie.focus();
     } else ouvrir.focus();
   }

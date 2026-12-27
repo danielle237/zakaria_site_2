@@ -6,6 +6,20 @@ Particuliers|Homes|للأفراد
 Entreprises|Businesses|للشركات
 Espace|Area|فضاء
 Réserver|Book|احجز
+Nettoyage vapeur|Steam cleaning|التنظيف بالبخار
+Canapés, matelas, véhicules, moteurs et cuisines.|Sofas, mattresses, vehicles, engines and kitchens.|الأرائك والمراتب والسيارات والمحركات والمطابخ.
+Ponçage de parquet|Parquet sanding|صقل الأرضيات الخشبية
+Remise à neuf des parquets.|Restoring wooden floors.|تجديد الأرضيات الخشبية.
+Cristallisation du marbre|Marble crystallisation|تلميع وتبلور الرخام
+Brillance et protection des sols en marbre.|Shine and protection for marble floors.|لمعان وحماية للأرضيات الرخامية.
+Espaces verts|Gardens and lawns|المساحات الخضراء
+Tonte du gazon, soin des fleurs et des plantes.|Lawn mowing, flower and plant care.|جزّ العشب والعناية بالأزهار والنباتات.
+Hygiène et petite maintenance|Hygiene supplies and small repairs|مستلزمات النظافة والصيانة البسيطة
+Consommables d’hygiène et petites réparations.|Hygiene supplies and minor repairs.|مستلزمات صحية وإصلاحات صغيرة.
+Présentation|About us|التعريف
+Nos valeurs|Our values|قيمنا
+Nos missions|Our missions|مهامنا
+Nos secteurs|Our sectors|قطاعاتنا
 Vidéo d’illustration|Stock video|فيديو توضيحي
 Précisez le service|Which service?|حدّد الخدمة
 📍 Utiliser ma position|📍 Use my location|📍 استعمل موقعي
@@ -48,9 +62,9 @@ Nos réalisations|Our work|أعمالنا
 Contact|Contact|اتصل بنا
 Menu|Menu|القائمة
 Principale|Main|الرئيسية
-Clairevitre Multi-Services — Nettoyage et entretien|Clairevitre Multi-Services — Cleaning and maintenance|كليرفيتر — التنظيف والصيانة
-Nous contacter — Clairevitre Multi-Services|Contact us — Clairevitre Multi-Services|اتصل بنا — كليرفيتر
-À propos — Clairevitre Multi-Services|About us — Clairevitre Multi-Services|من نحن — كليرفيتر
+Claire Vitre Multi-Services — Nettoyage et entretien|Claire Vitre Multi-Services — Cleaning and maintenance|كليرفيتر — التنظيف والصيانة
+Nous contacter — Claire Vitre Multi-Services|Contact us — Claire Vitre Multi-Services|اتصل بنا — كليرفيتر
+À propos — Claire Vitre Multi-Services|About us — Claire Vitre Multi-Services|من نحن — كليرفيتر
 ✨ Devis gratuit|✨ Free quote|✨ تقدير مجاني
 Tout ce qui doit|Everything that should|كل ما يجب أن
 briller|shine|يلمع
@@ -253,10 +267,10 @@ Telegram|Telegram|تيليغرام
 propos|us|نحن
 Qui nous sommes et où nous allons.|Who we are and where we are going.|من نحن وإلى أين نسير.
 L'entreprise|The company|المؤسسة
-Clairevitre Multi-Services propose le nettoyage et l'entretien de maisons, bureaux, restaurants, piscines, marbre, fauteuils, vitres (y compris en hauteur) et panneaux solaires, avec un devis gratuit.|Clairevitre Multi-Services cleans and maintains homes, offices, restaurants, pools, marble, armchairs, windows (including high-rise) and solar panels, with a free quote.|تقدّم كليرفيتر خدمات تنظيف وصيانة المنازل والمكاتب والمطاعم والمسابح والرخام والأرائك والزجاج (بما في ذلك المرتفعات) والألواح الشمسية، مع تقدير مجاني.
+Claire Vitre Multi-Services propose le nettoyage et l'entretien de maisons, bureaux, restaurants, piscines, marbre, fauteuils, vitres (y compris en hauteur) et panneaux solaires, avec un devis gratuit.|Claire Vitre Multi-Services cleans and maintains homes, offices, restaurants, pools, marble, armchairs, windows (including high-rise) and solar panels, with a free quote.|تقدّم كليرفيتر خدمات تنظيف وصيانة المنازل والمكاتب والمطاعم والمسابح والرخام والأرائك والزجاج (بما في ذلك المرتفعات) والألواح الشمسية، مع تقدير مجاني.
 Notre histoire|Our story|قصتنا
 Tout a commencé avec un seau, une raclette et l'envie de travailler. Jeune et nouveau dans le métier, Zakaria a remarqué que beaucoup de familles et de commerçants manquaient de temps pour entretenir leurs espaces.|It all began with a bucket, a squeegee and the will to work. Young and new to the trade, Zakaria noticed that many families and shopkeepers lacked time to look after their spaces.|بدأ كل شيء بسطل وممسحة زجاج ورغبة في العمل. زكريا، الشاب الجديد في المهنة، لاحظ أن كثيرًا من العائلات والتجار لا يجدون وقتًا للعناية بفضاءاتهم.
-Plutôt que d'attendre qu'on lui propose un emploi, il a choisi de créer le sien : Clairevitre Multi-Services. Son idée est simple : arriver à l'heure, faire le travail avec soin et ne partir qu'une fois le client satisfait.|Rather than waiting for a job offer, he chose to create his own: Clairevitre Multi-Services. His idea is simple: arrive on time, work with care and leave only once the client is satisfied.|بدل انتظار عرض عمل، اختار أن يصنع عمله بنفسه: كليرفيتر. فكرته بسيطة: الحضور في الموعد، وإتقان العمل، وعدم المغادرة قبل رضا الحريف.
+Plutôt que d'attendre qu'on lui propose un emploi, il a choisi de créer le sien : Claire Vitre Multi-Services. Son idée est simple : arriver à l'heure, faire le travail avec soin et ne partir qu'une fois le client satisfait.|Rather than waiting for a job offer, he chose to create his own: Claire Vitre Multi-Services. His idea is simple: arrive on time, work with care and leave only once the client is satisfied.|بدل انتظار عرض عمل، اختار أن يصنع عمله بنفسه: كليرفيتر. فكرته بسيطة: الحضور في الموعد، وإتقان العمل، وعدم المغادرة قبل رضا الحريف.
 L'aventure ne fait que commencer. Chaque nouveau client est une occasion d'apprendre, de progresser et, demain, de donner du travail à d'autres jeunes.|The adventure is only beginning. Every new client is a chance to learn, improve and, tomorrow, give work to other young people.|المغامرة في بدايتها. كل حريف جديد فرصة للتعلّم والتقدّم، وغدًا لتوفير العمل لشباب آخرين.
 Nos ambitions|Our ambitions|طموحاتنا
 La qualité d'abord|Quality first|الجودة أولًا
@@ -274,7 +288,7 @@ Une surface à faire briller ?|Something to make shine?|هل لديك مكان �
 Décrivez-nous votre besoin, le devis est gratuit.|Tell us what you need, the quote is free.|صف لنا حاجتك، التقدير مجاني.
 Nos partenaires|Our partners|شركاؤنا
 Bientôt disponible|Coming soon|قريبًا
-Clairevitre Multi-Services. Tous droits réservés.|Clairevitre Multi-Services. All rights reserved.|كليرفيتر. جميع الحقوق محفوظة.
+Claire Vitre Multi-Services. Tous droits réservés.|Claire Vitre Multi-Services. All rights reserved.|كليرفيتر. جميع الحقوق محفوظة.
 Retour en haut ↑|Back to top ↑|العودة إلى الأعلى ↑
 💬 Nous écrire|💬 Message us|💬 راسلنا
 Assistante virtuelle|Virtual assistant|مساعدة افتراضية
@@ -282,7 +296,7 @@ Assistant Clairevitre|Clairevitre assistant|مساعدة كليرفيتر
 Votre message|Your message|رسالتك
 Écrivez votre message…|Type your message…|اكتب رسالتك…
 Envoyer|Send|إرسال
-Bonjour 👋 Je suis Claire, l'assistante virtuelle de Clairevitre. Que puis-je faire pour vous ?|Hello 👋 I'm Claire, Clairevitre's virtual assistant. How can I help?|مرحبًا 👋 أنا كلير، المساعدة الافتراضية لكليرفيتر. كيف أساعدك؟
+Bonjour 👋 Je suis Claire, l'assistante virtuelle de Claire Vitre. Que puis-je faire pour vous ?|Hello 👋 I'm Claire, Clairevitre's virtual assistant. How can I help?|مرحبًا 👋 أنا كلير، المساعدة الافتراضية لكليرفيتر. كيف أساعدك؟
 🧽 Demander un devis|🧽 Request a quote|🧽 طلب تقدير
 📋 Vos services|📋 Your services|📋 خدماتكم
 📞 Vous contacter|📞 Contact you|📞 الاتصال بكم
