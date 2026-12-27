@@ -256,3 +256,7 @@ details p { margin-top:10px; color:var(--doux); }
 /* Logo CVMS */
 .logo i { width:58px; height:58px; flex:none; border-radius:50%; transform:none; animation:none; background:#fff url("logo-cvms.png") center/cover no-repeat; }
 .numeros { display:grid; line-height:1.25; font-size:.8rem; }
+
+.barre .logo i { width:68px; height:68px; }
+.pied .logo { flex-direction:column; align-items:flex-start; }
+.pied .logo i { width:150px; height:150px; }
