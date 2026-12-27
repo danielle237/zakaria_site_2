@@ -212,3 +212,10 @@ details p { margin-top:10px; color:var(--doux); }
 .reserver .bouton { padding:8px 16px; }
 @media (min-width:861px) { .barre .boite { flex-wrap:wrap; } .menu { gap:18px; } }
 @media (max-width:860px) { .reserver { margin-inline-start:auto; } .reserver a:not(.bouton) { display:none; } .barre .boite .langues { margin-inline-start:0; } }
+
+/* Barre du haut : tout tient sur une ligne */
+.barre .boite { flex-wrap:nowrap; width:min(1340px, calc(100% - 24px)); max-width:none; padding-inline:0; gap:12px; }
+.barre .logo { white-space:nowrap; }
+.menu a { white-space:nowrap; }
+@media (min-width:861px) { .menu { gap:14px; font-size:.9rem; } .barre .logo { font-size:1rem; } .reserver { font-size:.9rem; } }
+@media (min-width:861px) and (max-width:1199px) { .burger { display:block; } .menu { display:none; position:absolute; top:72px; left:0; right:0; flex-direction:column; gap:14px; padding:20px 24px; background:var(--nuit); } .menu.ouvert { display:flex; } .barre .boite .langues { margin-inline-start:auto; } }
