@@ -6,6 +6,10 @@ Particuliers|Homes|للأفراد
 Entreprises|Businesses|للشركات
 Espace|Area|فضاء
 Réserver|Book|احجز
+Réserver par WhatsApp|Book via WhatsApp|احجز عبر واتساب
+Téléphone|Phone|الهاتف
+E-mail (facultatif)|E-mail (optional)|البريد الإلكتروني (اختياري)
+Société (facultatif)|Company (optional)|الشركة (اختياري)
 Réserver →|Book →|احجز ←
 Réserver ou demander un devis|Book or request a quote|احجز أو اطلب عرض سعر
 Heure souhaitée|Preferred time|الوقت المطلوب

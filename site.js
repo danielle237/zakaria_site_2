@@ -55,7 +55,9 @@ if (formulaire) {
   formulaire.addEventListener("submit", e => {
     e.preventDefault();
     const d = new FormData(formulaire);
-    const lignes = ["Bonjour, je souhaite réserver.", `Nom : ${d.get("nom")}`, `Service : ${d.get("service")}`, `Lieu : ${d.get("lieu")}`];
+    const lignes = ["Bonjour, je souhaite réserver.", `Nom : ${d.get("nom")}`, `Téléphone : ${d.get("telephone")}`, `Service : ${d.get("service")}`, `Lieu : ${d.get("lieu")}`];
+    if (d.get("societe")) lignes.push(`Société : ${d.get("societe")}`);
+    if (d.get("email")) lignes.push(`E-mail : ${d.get("email")}`);
     if (d.get("date")) lignes.push(`Date souhaitée : ${d.get("date").split("-").reverse().join("/")}`);
     if (d.get("heure")) lignes.push(`Heure souhaitée : ${d.get("heure")}`);
     if (d.get("details")) lignes.push(`Détails : ${d.get("details")}`);

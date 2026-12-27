@@ -34,12 +34,15 @@
   <section id="devis"><div class="titre anime"><h2>Réserver ou demander un devis</h2><p>Vous relisez le message dans WhatsApp avant de l'envoyer.</p></div>
     <form id="formulaire" class="anime">
       <label>Votre nom <input name="nom" autocomplete="name" required></label>
+      <label>Téléphone <input type="tel" name="telephone" autocomplete="tel" required></label>
+      <label>E-mail (facultatif) <input type="email" name="email" autocomplete="email"></label>
+      <label>Société (facultatif) <input name="societe" autocomplete="organization"></label>
       <label>Service <select name="service" id="service" required><option value="">Choisir…</option><option>Maison</option><option>Piscine</option><option>Restaurant</option><option>Fauteuils et canapés</option><option>Vitres</option><option>Panneaux solaires</option><option>Bureaux</option><option>Marbre</option><option>Vitres en hauteur</option><option>Après travaux</option><option>Déménagement</option><option>Après une fête</option><option>Cuisine en profondeur</option><option>Salles de bain</option><option>Parties communes</option><option>Commerces</option><option>Locations de vacances</option><option>Matelas, tapis et moquettes</option><option>Intérieur de voiture</option><option>Terrasses et façades basses</option><option>Climatiseurs</option><option>Écoles et salles de prière</option><option>Abonnements</option><option>Autre</option></select></label>
       <label>Quartier ou ville <input name="lieu" autocomplete="address-level2" required></label>
       <label>Date souhaitée <input type="date" name="date" id="date"></label>
       <label>Heure souhaitée <input type="time" name="heure"></label>
       <label class="large">Détails <textarea name="details" rows="4" placeholder="Surface, nombre de pièces, de panneaux, de fauteuils…"></textarea></label>
-      <div class="large"><button class="bouton" type="submit">Préparer le message WhatsApp</button></div>
+      <div class="large"><button class="bouton" type="submit">Réserver par WhatsApp</button></div>
       <p class="large" id="message" role="status"></p>
     </form>
   </section>
