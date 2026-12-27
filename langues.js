@@ -6,6 +6,9 @@ Particuliers|Homes|للأفراد
 Entreprises|Businesses|للشركات
 Espace|Area|فضاء
 Réserver|Book|احجز
+Cuisine : avant / après|Kitchen: before / after|المطبخ: قبل / بعد
+Sols extérieurs : avant / après|Outdoor floors: before / after|الأرضيات الخارجية: قبل / بعد
+Des exemples de résultats, en photos d’illustration.|Sample results, shown with stock photos.|أمثلة عن النتائج بصور توضيحية.
 Nous écrire|Message us|راسلنا
 Nettoyage de vitres en hauteur|Window cleaning at height|تنظيف الزجاج في الأماكن العالية
 Claire Vitre Multi Services, une entreprise dynamique et innovante, se positionne comme un expert reconnu de la propreté, offrant des solutions personnalisées qui répondent aux exigences variées de ses clients.|Claire Vitre Multi Services is a dynamic, innovative company and a recognised cleaning expert, offering tailored solutions for its clients’ varied needs.|كلير فيتر متعددة الخدمات شركة ديناميكية ومبتكرة، خبيرة معترف بها في النظافة، تقدّم حلولاً مخصّصة تستجيب لمتطلبات زبائنها.

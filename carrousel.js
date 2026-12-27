@@ -4,6 +4,8 @@
   if (!piste) return;
   // Photos d'illustration avant/après (Wikimedia Commons). Remplacez-les par les vôtres.
   const PHOTOS_AA = {
+  "Cuisine : avant / après": { src: "avant-apres-cuisine.jpg" },
+  "Sols extérieurs : avant / après": { src: "avant-apres-sol.jpg" },
   "Vitres : avant / après": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Before_and_after_window_cleaning.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Before_and_after_window_cleaning.jpg",
@@ -23,6 +25,7 @@
     const cadre = tuile.querySelector(".photo");
     cadre.className = "photo remplie";
     cadre.innerHTML = `<img alt="" src="${p.src}"><span class="etiquette">Photo d'illustration</span>`;
+    if (!p.page) return; // photo de la brochure CVMS : pas de crédit externe
     const credit = document.createElement("a");
     credit.className = "credit-aa"; credit.href = p.page; credit.target = "_blank"; credit.rel = "noopener";
     credit.textContent = `${p.auteur}, ${p.licence}`;
