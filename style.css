@@ -269,3 +269,6 @@ details p { margin-top:10px; color:var(--doux); }
 .photos-espace .avec-photo { overflow:hidden; }
 .photos-espace .vignette { display:block; width:auto; align-self:stretch; min-width:calc(100% + 60px); height:210px; object-fit:cover; margin:-30px -30px 14px; border-radius:0; }
 .photos-espace .avec-photo .icone { display:none; }
+
+.piege { position:absolute; inset-inline-start:-9999px; width:1px; height:1px; overflow:hidden; }
+.resa-form > * { align-self:start; }

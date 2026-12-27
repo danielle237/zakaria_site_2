@@ -6,6 +6,8 @@ Particuliers|Homes|للأفراد
 Entreprises|Businesses|للشركات
 Espace|Area|فضاء
 Réserver|Book|احجز
+Date et heure souhaitées|Preferred date and time|التاريخ والوقت المطلوبان
+Position ajoutée. Écrivez aussi votre quartier.|Location added. Please also type your area.|أُضيف الموقع. اكتب أيضًا اسم حيّك.
 Nettoyage vapeur|Steam cleaning|التنظيف بالبخار
 Canapés, matelas, véhicules, moteurs et cuisines.|Sofas, mattresses, vehicles, engines and kitchens.|الأرائك والمراتب والسيارات والمحركات والمطابخ.
 Ponçage de parquet|Parquet sanding|صقل الأرضيات الخشبية

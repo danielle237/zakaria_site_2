@@ -48,7 +48,8 @@ const formulaire = document.getElementById("formulaire");
 if (formulaire) {
   const jour = new Date();
   jour.setMinutes(jour.getMinutes() - jour.getTimezoneOffset());
-  document.getElementById("date").min = jour.toISOString().slice(0, 10);
+  document.getElementById("date").min = jour.toISOString().slice(0, 16);
+  const ouverture = Date.now();
 
   const choisi = new URLSearchParams(location.search).get("service");
   const liste = document.getElementById("service");
@@ -68,12 +69,19 @@ if (formulaire) {
     const etat = document.getElementById("etat-position");
     if (!navigator.geolocation) { etat.textContent = "Localisation indisponible : écrivez votre quartier."; return; }
     etat.textContent = "Recherche de votre position…";
-    navigator.geolocation.getCurrentPosition(p => {
-      const point = `${p.coords.latitude.toFixed(5)},${p.coords.longitude.toFixed(5)}`;
+    navigator.geolocation.getCurrentPosition(async p => {
+      const { latitude, longitude } = p.coords;
+      const point = `${latitude.toFixed(5)},${longitude.toFixed(5)}`;
       document.getElementById("carte").value = `https://www.google.com/maps?q=${point}`;
-      const lieu = document.getElementById("lieu");
-      if (!lieu.value) lieu.value = point;
-      etat.textContent = "Position ajoutée à votre demande.";
+      let nom = "";
+      try {
+        // Nom du quartier et de la ville (OpenStreetMap)
+        const r = await fetch(`https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=16&accept-language=fr&lat=${latitude}&lon=${longitude}`);
+        const a = (await r.json()).address || {};
+        nom = [...new Set([a.neighbourhood || a.suburb || a.quarter || a.village, a.city || a.town || a.municipality || a.county].filter(Boolean))].join(", ");
+      } catch (e) {}
+      if (nom) document.getElementById("lieu").value = nom;
+      etat.textContent = nom ? "Position ajoutée à votre demande." : "Position ajoutée. Écrivez aussi votre quartier.";
     }, () => { etat.textContent = "Localisation indisponible : écrivez votre quartier."; },
     { enableHighAccuracy: true, timeout: 15000 });
   });
@@ -81,12 +89,16 @@ if (formulaire) {
   formulaire.addEventListener("submit", e => {
     e.preventDefault();
     const d = new FormData(formulaire);
+    // Anti-robots : champ piège rempli ou envoi en moins de 3 secondes
+    if (d.get("site_web") || Date.now() - ouverture < 3000) return;
     const lignes = ["Bonjour, je souhaite réserver.", `Nom : ${d.get("nom")}`, `Téléphone : ${d.get("telephone")}`, `Service : ${d.get("service") === "Autre" ? d.get("autre") : d.get("service")}`, `Lieu : ${d.get("lieu")}`];
     if (d.get("carte")) lignes.push(`Localisation : ${d.get("carte")}`);
     if (d.get("societe")) lignes.push(`Société : ${d.get("societe")}`);
     if (d.get("email")) lignes.push(`E-mail : ${d.get("email")}`);
-    if (d.get("date")) lignes.push(`Date souhaitée : ${d.get("date").split("-").reverse().join("/")}`);
-    if (d.get("heure")) lignes.push(`Heure souhaitée : ${d.get("heure")}`);
+    if (d.get("quand")) {
+      const [jourChoisi, heure] = d.get("quand").split("T");
+      lignes.push(`Date et heure souhaitées : ${jourChoisi.split("-").reverse().join("/")} à ${heure}`);
+    }
     if (d.get("details")) lignes.push(`Détails : ${d.get("details")}`);
     if (!CONTACT.whatsapp) {
       document.getElementById("message").textContent = "Maquette : le numéro WhatsApp n'est pas encore configuré.";
