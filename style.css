@@ -260,3 +260,8 @@ details p { margin-top:10px; color:var(--doux); }
 .barre .logo i { width:68px; height:68px; }
 .pied .logo { flex-direction:column; align-items:flex-start; }
 .pied .logo i { width:150px; height:150px; }
+
+/* Boutons : orange profond du flyer, texte blanc */
+.bouton:not(.verre) { background:linear-gradient(120deg,#e8501c,#f4691f); color:#fff; box-shadow:0 10px 24px rgba(232,80,28,.38); text-shadow:0 1px 1px rgba(0,0,0,.18); }
+.bouton:not(.verre):hover { background:linear-gradient(120deg,#d64412,#e8501c); box-shadow:0 14px 30px rgba(232,80,28,.5); }
+.langues button[aria-pressed="true"] { background:#fff; color:#0b3c91; }
