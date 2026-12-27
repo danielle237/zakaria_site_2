@@ -6,6 +6,39 @@ Particuliers|Homes|للأفراد
 Entreprises|Businesses|للشركات
 Espace|Area|فضاء
 Réserver|Book|احجز
+Nettoyage de vitres en hauteur|Window cleaning at height|تنظيف الزجاج في الأماكن العالية
+Claire Vitre Multi Services, une entreprise dynamique et innovante, se positionne comme un expert reconnu de la propreté, offrant des solutions personnalisées qui répondent aux exigences variées de ses clients.|Claire Vitre Multi Services is a dynamic, innovative company and a recognised cleaning expert, offering tailored solutions for its clients’ varied needs.|كلير فيتر متعددة الخدمات شركة ديناميكية ومبتكرة، خبيرة معترف بها في النظافة، تقدّم حلولاً مخصّصة تستجيب لمتطلبات زبائنها.
+Dans un contexte de forte concurrence, notre affiliation stratégique au Groupe ABC Services représente un gage de solidité et de fiabilité.|In a highly competitive market, our strategic affiliation with the ABC Services Group is a guarantee of strength and reliability.|في ظلّ منافسة قوية، يمثّل انتماؤنا الاستراتيجي إلى مجموعة ABC Services ضمانًا للمتانة والثقة.
+Le respect des normes internationales de nettoyage.|Compliance with international cleaning standards.|احترام المعايير الدولية للتنظيف.
+Une écoute active des besoins spécifiques des entreprises en Côte d’Ivoire.|Active listening to the specific needs of businesses in Côte d’Ivoire.|إصغاء فعّال لحاجيات المؤسسات في كوت ديفوار.
+Des produits et des méthodes respectueux de l’environnement et de la santé des occupants.|Products and methods that respect the environment and occupants’ health.|منتجات وأساليب تحترم البيئة وصحة المستعملين.
+L’adoption de technologies modernes pour optimiser l’efficacité du nettoyage.|Modern technology to make cleaning more effective.|اعتماد تقنيات حديثة لتحسين فعالية التنظيف.
+Assainir les espaces de travail pour favoriser la productivité et le bien-être des collaborateurs.|Keep workplaces healthy to support productivity and staff well-being.|تطهير فضاءات العمل لدعم الإنتاجية وراحة الموظفين.
+Valoriser l’image de marque de nos clients à travers une propreté irréprochable de leurs locaux.|Enhance our clients’ brand image with spotless premises.|إبراز صورة زبائننا من خلال نظافة لا تشوبها شائبة.
+Garantir une hygiène stricte conforme aux exigences sanitaires en vigueur.|Guarantee strict hygiene in line with current health requirements.|ضمان نظافة صارمة مطابقة للشروط الصحية المعمول بها.
+Équipe en train de nettoyer un sol|Team cleaning a floor|فريق ينظّف أرضية
+Cuisine professionnelle|Professional kitchen|مطبخ مهني
+Bureaux|Offices|المكاتب
+Sièges sociaux et plateaux de bureaux.|Head offices and office floors.|المقرات الاجتماعية وطوابق المكاتب.
+Commerces|Shops|المحلات
+Centres commerciaux et boutiques de luxe.|Shopping centres and luxury boutiques.|المراكز التجارية والمحلات الفاخرة.
+Santé|Health|الصحة
+Établissements de santé et cliniques.|Healthcare facilities and clinics.|المؤسسات الصحية والمصحات.
+Hôtellerie|Hospitality|الفندقة
+Hôtellerie et restauration.|Hotels and catering.|الفنادق والمطاعم.
+Industrie|Industry|الصناعة
+Secteur industriel et logistique.|Industrial and logistics sector.|القطاع الصناعي واللوجستي.
+Entretien des espaces verts.|Care of green spaces.|العناية بالمساحات الخضراء.
+Faites-nous confiance|Why trust us|ثقوا بنا
+Équipes qualifiées|Qualified teams|فرق مؤهلة
+Un personnel formé aux techniques spécifiques et doté d’équipements de protection (EPI).|Staff trained in specialist techniques and equipped with protective gear.|عمال مدرّبون على تقنيات خاصة ومجهّزون بمعدّات الوقاية.
+Suivi de proximité|Close follow-up|متابعة عن قرب
+Un contrôleur qualité dédié pour chaque site afin d’assurer un reporting régulier.|A dedicated quality controller for each site, with regular reporting.|مراقب جودة لكل موقع مع تقارير منتظمة.
+Flexibilité|Flexibility|المرونة
+Des interventions planifiées selon vos horaires pour ne pas perturber votre activité.|Work scheduled around your hours so your business is not disrupted.|تدخّلات حسب أوقاتكم دون تعطيل نشاطكم.
+Assurance|Insurance|التأمين
+Couverture RC professionnelle pour une tranquillité d’esprit totale.|Professional liability insurance for complete peace of mind.|تغطية المسؤولية المدنية المهنية لراحة بالكم.
+Domaines d’intervention|Areas we work in|مجالات التدخّل
 Date et heure souhaitées|Preferred date and time|التاريخ والوقت المطلوبان
 Position ajoutée. Écrivez aussi votre quartier.|Location added. Please also type your area.|أُضيف الموقع. اكتب أيضًا اسم حيّك.
 Nettoyage vapeur|Steam cleaning|التنظيف بالبخار
