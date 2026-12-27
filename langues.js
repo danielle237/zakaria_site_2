@@ -6,6 +6,7 @@ Particuliers|Homes|للأفراد
 Entreprises|Businesses|للشركات
 Espace|Area|فضاء
 Réserver|Book|احجز
+Nous écrire|Message us|راسلنا
 Nettoyage de vitres en hauteur|Window cleaning at height|تنظيف الزجاج في الأماكن العالية
 Claire Vitre Multi Services, une entreprise dynamique et innovante, se positionne comme un expert reconnu de la propreté, offrant des solutions personnalisées qui répondent aux exigences variées de ses clients.|Claire Vitre Multi Services is a dynamic, innovative company and a recognised cleaning expert, offering tailored solutions for its clients’ varied needs.|كلير فيتر متعددة الخدمات شركة ديناميكية ومبتكرة، خبيرة معترف بها في النظافة، تقدّم حلولاً مخصّصة تستجيب لمتطلبات زبائنها.
 Dans un contexte de forte concurrence, notre affiliation stratégique au Groupe ABC Services représente un gage de solidité et de fiabilité.|In a highly competitive market, our strategic affiliation with the ABC Services Group is a guarantee of strength and reliability.|في ظلّ منافسة قوية، يمثّل انتماؤنا الاستراتيجي إلى مجموعة ABC Services ضمانًا للمتانة والثقة.

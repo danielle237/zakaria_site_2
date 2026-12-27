@@ -293,3 +293,6 @@ details p { margin-top:10px; color:var(--doux); }
 @media (min-width:861px) { .menu { font-size:.84rem; gap:13px; } .barre .bouton { font-size:.86rem; } }
 @media (min-width:861px) and (max-width:1279px) { .numeros { display:none; } }
 @media (min-width:861px) { .barre .boite { gap:8px; } .menu { gap:11px; font-size:.8rem; } .barre .logo { font-size:.95rem; } .numeros { font-size:.75rem; } .barre .logo i { width:60px; height:60px; } .hero-video h1 { font-size:clamp(2.4rem,4.4vw,3.8rem); } }
+
+.flottant img { width:42px; height:42px; border-radius:50%; background:#fff; margin:-8px 0 -8px -14px; }
+.chat-tete img.avatar { width:52px; height:52px; padding:0; border-radius:50%; background:#fff; object-fit:cover; flex:none; }
