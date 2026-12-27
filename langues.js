@@ -6,6 +6,12 @@ Particuliers|Homes|للأفراد
 Entreprises|Businesses|للشركات
 Espace|Area|فضاء
 Réserver|Book|احجز
+Pour qui ?|Who is it for?|لمن هذه الخدمات؟
+Choisissez votre espace.|Choose your area.|اختر فضاءك.
+Services particuliers|Home services|خدمات الأفراد
+Services entreprises|Business services|خدمات الشركات
+Voir l’espace Particuliers|See home services|اطّلع على خدمات الأفراد
+Voir l’espace Entreprises|See business services|اطّلع على خدمات الشركات
 Réserver par WhatsApp|Book via WhatsApp|احجز عبر واتساب
 Téléphone|Phone|الهاتف
 E-mail (facultatif)|E-mail (optional)|البريد الإلكتروني (اختياري)

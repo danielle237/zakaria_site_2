@@ -219,3 +219,9 @@ details p { margin-top:10px; color:var(--doux); }
 .menu a { white-space:nowrap; }
 @media (min-width:861px) { .menu { gap:14px; font-size:.9rem; } .barre .logo { font-size:1rem; } .reserver { font-size:.9rem; } }
 @media (min-width:861px) and (max-width:1199px) { .burger { display:block; } .menu { display:none; position:absolute; top:72px; left:0; right:0; flex-direction:column; gap:14px; padding:20px 24px; background:var(--nuit); } .menu.ouvert { display:flex; } .barre .boite .langues { margin-inline-start:auto; } }
+
+/* Accueil : particuliers et entreprises */
+.grille.deux { grid-template-columns:repeat(auto-fit, minmax(min(100%, 380px), 1fr)); }
+.deux .carte { display:flex; flex-direction:column; gap:14px; }
+.deux ul { columns:2; padding-inline-start:18px; }
+.deux .bouton { margin-top:auto; align-self:flex-start; }
