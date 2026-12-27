@@ -296,3 +296,11 @@ details p { margin-top:10px; color:var(--doux); }
 
 .flottant img { width:42px; height:42px; border-radius:50%; background:#fff; margin:-8px 0 -8px -14px; }
 .chat-tete img.avatar { width:52px; height:52px; padding:0; border-radius:50%; background:#fff; object-fit:cover; flex:none; }
+
+/* Assistant : zone de saisie et fil de discussion */
+.chat-fil { background:#f0f9ff; }
+.chat-saisie { background:#e0f2fe !important; border-top:2px solid #7dd3fc; }
+.chat-saisie input { background:#fff; border:2px solid #38bdf8; color:#062a5e; }
+.chat-saisie input::placeholder { color:#3b6ea5; }
+.chat-saisie input:focus { border-color:#0b3c91; box-shadow:0 0 0 4px rgba(56,189,248,.35); }
+.chat-saisie button { background:linear-gradient(135deg,#1d6fd6,#0b3c91); color:#fff; font-size:1.1rem; }
