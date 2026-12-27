@@ -6,6 +6,10 @@ Particuliers|Homes|للأفراد
 Entreprises|Businesses|للشركات
 Espace|Area|فضاء
 Réserver|Book|احجز
+📍 Utiliser ma position|📍 Use my location|📍 استعمل موقعي
+Recherche de votre position…|Finding your location…|جارٍ تحديد موقعك…
+Position ajoutée à votre demande.|Location added to your request.|أُضيف موقعك إلى الطلب.
+Localisation indisponible : écrivez votre quartier.|Location unavailable: type your area.|تعذّر تحديد الموقع: اكتب اسم حيّك.
 Réservez votre|Book your|احجز
 passage|visit|موعدك
 Le devis est gratuit.|The quote is free.|عرض السعر مجاني.

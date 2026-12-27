@@ -238,3 +238,7 @@ details p { margin-top:10px; color:var(--doux); }
 
 /* Logo de démonstration Clairevitre */
 .logo i { width:38px; height:38px; flex:none; border-radius:10px; transform:none; animation:none; background:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><rect width='40' height='40' rx='10' fill='%23f5b301'/><g fill='none' stroke='%231c1813' stroke-width='2.6' stroke-linejoin='round'><rect x='9' y='11' width='19' height='20' rx='2'/><path d='M18.5 11v20M9 21h19'/></g><path d='M31 4l1.8 4.7L37.5 10.500l-4.7 1.800L31 17l-1.800-4.7-4.700-1.800 4.700-1.800z' fill='%23fff'/></svg>") center/contain no-repeat; }
+
+.lieu { display:grid; gap:8px; align-content:start; }
+.position { justify-self:start; font:inherit; font-size:.9rem; font-weight:700; cursor:pointer; padding:7px 14px; border-radius:999px; border:2px solid var(--eau); background:transparent; color:var(--texte); }
+.position:hover { background:var(--eau); color:var(--nuit); }

@@ -53,10 +53,26 @@ if (formulaire) {
   const liste = document.getElementById("service");
   if ([...liste.options].some(o => o.value === choisi)) liste.value = choisi;
 
+  const position = document.getElementById("position");
+  if (position) position.addEventListener("click", () => {
+    const etat = document.getElementById("etat-position");
+    if (!navigator.geolocation) { etat.textContent = "Localisation indisponible : écrivez votre quartier."; return; }
+    etat.textContent = "Recherche de votre position…";
+    navigator.geolocation.getCurrentPosition(p => {
+      const point = `${p.coords.latitude.toFixed(5)},${p.coords.longitude.toFixed(5)}`;
+      document.getElementById("carte").value = `https://www.google.com/maps?q=${point}`;
+      const lieu = document.getElementById("lieu");
+      if (!lieu.value) lieu.value = point;
+      etat.textContent = "Position ajoutée à votre demande.";
+    }, () => { etat.textContent = "Localisation indisponible : écrivez votre quartier."; },
+    { enableHighAccuracy: true, timeout: 15000 });
+  });
+
   formulaire.addEventListener("submit", e => {
     e.preventDefault();
     const d = new FormData(formulaire);
     const lignes = ["Bonjour, je souhaite réserver.", `Nom : ${d.get("nom")}`, `Téléphone : ${d.get("telephone")}`, `Service : ${d.get("service")}`, `Lieu : ${d.get("lieu")}`];
+    if (d.get("carte")) lignes.push(`Localisation : ${d.get("carte")}`);
     if (d.get("societe")) lignes.push(`Société : ${d.get("societe")}`);
     if (d.get("email")) lignes.push(`E-mail : ${d.get("email")}`);
     if (d.get("date")) lignes.push(`Date souhaitée : ${d.get("date").split("-").reverse().join("/")}`);
