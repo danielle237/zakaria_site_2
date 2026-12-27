@@ -136,8 +136,8 @@
 };
   window.PHOTOS = P;
   const credits = [];
-  document.querySelectorAll("#services .carte").forEach(carte => {
-    const nom = carte.querySelector("h3").textContent;
+  document.querySelectorAll("#services .carte, .photos-espace .carte").forEach(carte => {
+    const nom = carte.querySelector("h3, h2").textContent;
     const p = P[nom];
     if (!p) return;
     const img = document.createElement("img");
@@ -156,5 +156,5 @@
     a.textContent = `${nom} — ${p.auteur}, ${p.licence}`;
     bloc.appendChild(a);
   });
-  document.getElementById("services").appendChild(bloc);
+  (document.getElementById("services") || document.querySelector(".photos-espace"))?.appendChild(bloc);
 })();
