@@ -1,4 +1,4 @@
-// Photos d'illustration (Wikimedia Commons, licences libres). Remplacez-les par vos propres photos.
+// Photos d'illustration (Wikimedia Commons, Unsplash et Pexels, licences libres). Remplacez-les par vos propres photos.
 (() => {
   const P = {
   "Maisons": {
@@ -132,7 +132,12 @@
     "page": "https://commons.wikimedia.org/wiki/File:An_industrial_vacuum_cleaner_in_Ecopark,_Hung_Yen.jpg",
     "auteur": "Donald Trung",
     "licence": "CC BY-SA 4.0"
-  }
+  },
+  "Nettoyage vapeur": {"src": "https://images.unsplash.com/photo-1776585617123-84cb50100bd0?auto=format&fit=crop&w=960&h=640&q=75", "page": "https://images.unsplash.com/photo-1776585617123-84cb50100bd0?auto=format&fit=crop&w=960&h=640&q=75", "auteur": "Unsplash", "licence": "licence Unsplash"},
+  "Ponçage de parquet": {"src": "https://images.unsplash.com/photo-1770982726897-5e85ad0601c3?auto=format&fit=crop&w=960&h=640&q=75", "page": "https://unsplash.com/photos/AdxxHwHXg0Q", "auteur": "Unsplash", "licence": "licence Unsplash"},
+  "Cristallisation du marbre": {"src": "https://images.pexels.com/photos/7045766/pexels-photo-7045766.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=960&h=640", "page": "https://www.pexels.com/photo/interior-of-hallway-with-marble-floor-in-luxury-apartment-7045766/", "auteur": "Pexels", "licence": "licence Pexels"},
+  "Espaces verts": {"src": "https://images.pexels.com/photos/6728925/pexels-photo-6728925.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=960&h=640", "page": "https://www.pexels.com/photo/a-person-cutting-grass-with-a-lawn-mower-6728925/", "auteur": "Pexels", "licence": "licence Pexels"},
+  "Hygiène et petite maintenance": {"src": "https://images.pexels.com/photos/29226620/pexels-photo-29226620.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=960&h=640", "page": "https://www.pexels.com/photo/professional-plumber-installing-a-radiator-pipe-29226620/", "auteur": "Pexels", "licence": "licence Pexels"}
 };
   window.PHOTOS = P;
   const credits = [];
