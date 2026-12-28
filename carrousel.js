@@ -6,6 +6,7 @@
   const PHOTOS_AA = {
   "Cuisine : avant / après": { src: "avant-apres-cuisine.jpg" },
   "Sols extérieurs : avant / après": { src: "avant-apres-sol.jpg" },
+  "Façades : avant / après": { src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Before_and_after_low_pressure_cleaning.jpg/960px-Before_and_after_low_pressure_cleaning.jpg", page: "https://commons.wikimedia.org/wiki/File:Before_and_after_low_pressure_cleaning.jpg", auteur: "East Coast Powerwashing", licence: "CC BY-SA 3.0" },
   "Vitres : avant / après": {
     "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Before_and_after_window_cleaning.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Before_and_after_window_cleaning.jpg",
