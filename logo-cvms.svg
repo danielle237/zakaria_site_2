@@ -1,0 +1,33 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 496 496' width='1000' height='1000'>
+<defs>
+<linearGradient id='bl' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#3f9cf0'/><stop offset='.5' stop-color='#1668c4'/><stop offset='1' stop-color='#0b4a9b'/></linearGradient>
+<linearGradient id='or' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe766'/><stop offset='1' stop-color='#f0a500'/></linearGradient>
+<linearGradient id='an' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#f26a1b'/><stop offset='.45' stop-color='#f4b183'/><stop offset='.7' stop-color='#9fd3ae'/><stop offset='1' stop-color='#1f9a4a'/></linearGradient>
+<radialGradient id='fd'><stop offset='.4' stop-color='#fff'/><stop offset='1' stop-color='#e2e4e8'/></radialGradient>
+<path id='haut' d='M55 247A193 180 0 0 1 441 247'/>
+<path id='bas' d='M39 247A209 209 0 0 0 457 247'/>
+</defs>
+<ellipse cx='248' cy='247' rx='236' ry='227' fill='#fff' stroke='#ee4e14' stroke-width='9'/>
+<ellipse cx='248' cy='247' rx='224' ry='215' fill='none' stroke='#f7a14a' stroke-width='2'/>
+<ellipse cx='248' cy='247' rx='183' ry='167' fill='url(#fd)' stroke='url(#an)' stroke-width='6'/>
+<path d='M42 162 Q25 250 42 338' fill='none' stroke='#f26a1b' stroke-width='6' stroke-linecap='round'/><path d='M55 174 Q38 250 55 326' fill='none' stroke='#c9c9c9' stroke-width='6' stroke-linecap='round'/><path d='M68 188 Q51 250 68 312' fill='none' stroke='#1f9a4a' stroke-width='6' stroke-linecap='round'/><g transform='matrix(-1 0 0 1 496 0)'><path d='M42 162 Q25 250 42 338' fill='none' stroke='#f26a1b' stroke-width='6' stroke-linecap='round'/><path d='M55 174 Q38 250 55 326' fill='none' stroke='#c9c9c9' stroke-width='6' stroke-linecap='round'/><path d='M68 188 Q51 250 68 312' fill='none' stroke='#1f9a4a' stroke-width='6' stroke-linecap='round'/></g>
+<g fill='none' stroke='url(#bl)' stroke-linejoin='round' stroke-linecap='round'>
+ <path d='M222 216L93 194L136 325L264 374L390 320' stroke-width='9'/>
+ <path d='M110 200L146 315L232 346' stroke-width='3'/>
+</g>
+<g fill='url(#bl)' stroke='#0a3f86' stroke-width='1.5' stroke-linejoin='round'>
+ <path d='M141 244Q141 236 148 232L149 220L166 221L167 233Q176 240 176 252L173 325Q172 334 163 333L144 329Q137 327 137 319Z'/>
+ <rect x='145' y='209' width='25' height='13' rx='3'/>
+ <path d='M147 209L150 192L128 187L130 175L170 180Q190 184 189 200L178 201Q176 196 168 197L170 209Z'/>
+ <path d='M170 200Q184 210 180 232L173 231Q175 214 165 209Z'/>
+ <path d='M160 137L285 154L283 167L158 150Z'/>
+ <path d='M212 156L232 159L229 176L213 174Z'/>
+ <path d='M216 174L227 176L221 246L210 245Z'/>
+ <path d='M209 243L224 245L215 334Q214 343 205 342Q196 340 197 332Z'/>
+</g>
+<path d='M158 152L283 169' stroke='#0a3f86' stroke-width='4'/>
+<path d='M246.0 212.0L262.0 350.0L232.0 320.0L217.0 226.0Z' fill='#0d4f9e' /><path d='M246.0 212.0L311.5 199.0L319.2 266.5L254.0 281.0Z' fill='#e3a008' stroke='#cfe6ff' stroke-width='3'/><text transform='translate(282.7 239.6) rotate(-11)' y='21' font-size='62' font-weight='900' text-anchor='middle' font-family='Georgia,serif' fill='url(#or)' stroke='#8a5a00' stroke-width='1'>C</text><path d='M311.5 199.0L377.0 186.0L384.5 252.0L319.2 266.5Z' fill='#2fb0d6' stroke='#cfe6ff' stroke-width='3'/><text transform='translate(348.1 225.9) rotate(-11)' y='21' font-size='62' font-weight='900' text-anchor='middle' font-family='Georgia,serif' fill='url(#or)' stroke='#8a5a00' stroke-width='1'>V</text><path d='M254.0 281.0L319.2 266.5L327.0 334.0L262.0 350.0Z' fill='#17b3c9' stroke='#cfe6ff' stroke-width='3'/><text transform='translate(290.6 307.9) rotate(-11)' y='21' font-size='62' font-weight='900' text-anchor='middle' font-family='Georgia,serif' fill='url(#or)' stroke='#8a5a00' stroke-width='1'>M</text><path d='M319.2 266.5L384.5 252.0L392.0 318.0L327.0 334.0Z' fill='#7b3fb5' stroke='#cfe6ff' stroke-width='3'/><text transform='translate(355.7 292.6) rotate(-11)' y='21' font-size='62' font-weight='900' text-anchor='middle' font-family='Georgia,serif' fill='url(#or)' stroke='#8a5a00' stroke-width='1'>S</text><path d='M246.0 212.0L377.0 186.0L392.0 318.0L262.0 350.0Z' fill='none' stroke='#0d4f9e' stroke-width='7' stroke-linejoin='round'/>
+<g font-family='Cambria,Georgia,serif' font-weight='700' fill='#d9760d' text-anchor='middle'>
+<text font-size='30'><textPath href='#haut' startOffset='50%' textLength='350' lengthAdjust='spacingAndGlyphs'>CLAIRE VITRE MULTI-SERVICE</textPath></text>
+<text font-size='32'><textPath href='#bas' startOffset='50%' textLength='390' lengthAdjust='spacingAndGlyphs'>07 69 85 05 94 / 07 99 94 48 90</textPath></text>
+</g></svg>

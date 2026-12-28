@@ -6,9 +6,9 @@
   const SERVICES = ["Maison", "Piscine", "Restaurant", "Fauteuils et canapés", "Vitres", "Panneaux solaires", "Bureaux", "Marbre", "Vitres en hauteur", "Après travaux", "Déménagement", "Après une fête", "Cuisine en profondeur", "Salles de bain", "Parties communes", "Commerces", "Locations de vacances", "Matelas, tapis et moquettes", "Intérieur de voiture", "Terrasses et façades basses", "Climatiseurs", "Écoles et salles de prière", "Abonnements", "Autre"];
   const boite = document.createElement("div");
   boite.innerHTML = `
-    <button class="bouton flottant" id="ouvrir-chat" type="button" aria-expanded="false" aria-controls="chat"><img src="logo-cvms.png" alt=""> <span>Nous écrire</span></button>
+    <button class="bouton flottant" id="ouvrir-chat" type="button" aria-expanded="false" aria-controls="chat"><img src="logo-cvms.svg" alt=""> <span>Nous écrire</span></button>
     <div class="chat" id="chat" role="dialog" aria-label="Assistant Claire Vitre" hidden>
-      <div class="chat-tete"><img class="avatar" src="logo-cvms.png" alt=""><div><strong>Claire</strong><small>Assistante virtuelle</small></div><button type="button" id="fermer-chat" aria-label="Fermer">✕</button></div>
+      <div class="chat-tete"><img class="avatar" src="logo-cvms.svg" alt=""><div><strong>Claire</strong><small>Assistante virtuelle</small></div><button type="button" id="fermer-chat" aria-label="Fermer">✕</button></div>
       <div class="chat-fil" aria-live="polite"></div>
       <div class="chat-choix"></div>
       <form class="chat-saisie"><input aria-label="Votre message" placeholder="Écrivez votre message…" autocomplete="off"><button type="submit" aria-label="Envoyer">➤</button></form>

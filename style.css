@@ -254,7 +254,7 @@ details p { margin-top:10px; color:var(--doux); }
 @media (prefers-reduced-motion:reduce) { .hero-video .fond-video { display:none; } }
 
 /* Logo CVMS */
-.logo i { width:58px; height:58px; flex:none; border-radius:50%; transform:none; animation:none; background:#fff url("logo-cvms.png") center/cover no-repeat; }
+.logo i { width:58px; height:58px; flex:none; border-radius:50%; transform:none; animation:none; background:#fff url("logo-cvms.svg") center/cover no-repeat; }
 .numeros { display:grid; line-height:1.25; font-size:.8rem; }
 
 .barre .logo i { width:68px; height:68px; }
