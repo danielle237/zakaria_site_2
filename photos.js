@@ -137,7 +137,8 @@
   "Ponçage de parquet": {"src": "https://images.unsplash.com/photo-1770982726897-5e85ad0601c3?auto=format&fit=crop&w=960&h=640&q=75", "page": "https://unsplash.com/photos/AdxxHwHXg0Q", "auteur": "Unsplash", "licence": "licence Unsplash"},
   "Cristallisation du marbre": {"src": "https://images.pexels.com/photos/7045766/pexels-photo-7045766.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=960&h=640", "page": "https://www.pexels.com/photo/interior-of-hallway-with-marble-floor-in-luxury-apartment-7045766/", "auteur": "Pexels", "licence": "licence Pexels"},
   "Espaces verts": {"src": "https://images.pexels.com/photos/6728925/pexels-photo-6728925.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=960&h=640", "page": "https://www.pexels.com/photo/a-person-cutting-grass-with-a-lawn-mower-6728925/", "auteur": "Pexels", "licence": "licence Pexels"},
-  "Hygiène et petite maintenance": {"src": "https://images.pexels.com/photos/29226620/pexels-photo-29226620.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=960&h=640", "page": "https://www.pexels.com/photo/professional-plumber-installing-a-radiator-pipe-29226620/", "auteur": "Pexels", "licence": "licence Pexels"}
+  "Hygiène et petite maintenance": {"src": "https://images.pexels.com/photos/29226620/pexels-photo-29226620.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=960&h=640", "page": "https://www.pexels.com/photo/professional-plumber-installing-a-radiator-pipe-29226620/", "auteur": "Pexels", "licence": "licence Pexels"},
+  "Cuisine en profondeur": {"src": "cvms-cuisine.jpg"}
 };
   window.PHOTOS = P;
   const credits = [];
@@ -150,7 +151,7 @@
     img.onerror = () => img.remove();
     carte.prepend(img);
     carte.classList.add("avec-photo");
-    credits.push([nom, p]);
+    if (p.page) credits.push([nom, p]);
   });
   const bloc = document.createElement("details");
   bloc.className = "credits";
