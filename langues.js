@@ -119,6 +119,7 @@ Demander →|Request →|اطلب ←
 Nos photos avant et après arrivent bientôt.|Our before and after photos are coming soon.|صور قبل وبعد قادمة قريبًا.
 Photo à venir|Photo coming soon|الصورة قريبًا
 Piscine : avant / après|Pool: before / after|مسبح: قبل / بعد
+Façades : avant / après|Facades: before / after|الواجهات: قبل / بعد
 Vitres : avant / après|Windows: before / after|زجاج: قبل / بعد
 Fauteuils et canapés : avant / après|Armchairs and sofas: before / after|أرائك وكنبات: قبل / بعد
 Marbre : avant / après|Marble: before / after|رخام: قبل / بعد
