@@ -138,7 +138,7 @@
   "Cristallisation du marbre": {"src": "https://images.pexels.com/photos/7045766/pexels-photo-7045766.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=960&h=640", "page": "https://www.pexels.com/photo/interior-of-hallway-with-marble-floor-in-luxury-apartment-7045766/", "auteur": "Pexels", "licence": "licence Pexels"},
   "Espaces verts": {"src": "https://images.pexels.com/photos/6728925/pexels-photo-6728925.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=960&h=640", "page": "https://www.pexels.com/photo/a-person-cutting-grass-with-a-lawn-mower-6728925/", "auteur": "Pexels", "licence": "licence Pexels"},
   "Hygiène et petite maintenance": {"src": "https://images.pexels.com/photos/29226620/pexels-photo-29226620.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=960&h=640", "page": "https://www.pexels.com/photo/professional-plumber-installing-a-radiator-pipe-29226620/", "auteur": "Pexels", "licence": "licence Pexels"},
-  "Cuisine en profondeur": {"src": "cvms-cuisine.jpg"}
+  "Cuisine en profondeur": {"src": "https://images.pexels.com/photos/9462746/pexels-photo-9462746.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=960&h=640", "page": "https://www.pexels.com/photo/a-woman-cleaning-a-kitchen-9462746/", "auteur": "Pexels", "licence": "licence Pexels"}
 };
   window.PHOTOS = P;
   const credits = [];
