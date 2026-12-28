@@ -306,3 +306,4 @@ details p { margin-top:10px; color:var(--doux); }
 .chat-saisie button { background:linear-gradient(135deg,#1d6fd6,#0b3c91); color:#fff; font-size:1.1rem; }
 .chat-saisie input:focus-visible, .chat-saisie input:focus { outline:none; border-color:#0b3c91; }
 #realisations .photo.remplie { background:#eaf2ff; }
+.carte.mini.avec-photo > div { flex:1 1 0; min-width:0; }
